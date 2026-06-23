@@ -10,7 +10,7 @@ const ruleCatalog = [
       /(?:api[_-]?key|secret|token|password|private[_-]?key)\s*[:=]\s*["'][^"'\n]{12,}["']/i,
       /AIza[0-9A-Za-z\-_]{20,}/,
       /sk-[A-Za-z0-9]{20,}/,
-      /mongodb(?:\+srv)?:\/\/[^"'\s]+/i
+      /mongodb(?:\+srv)?:\/\/[^"'\s@]+:[^"'\s@]+@/i
     ],
     why: "Secrets committed in source code can be copied by anyone with repo access and abused in production.",
     fix: "Move secrets into environment variables, rotate exposed keys, and keep .env files out of Git."
