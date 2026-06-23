@@ -1,0 +1,18 @@
+{
+  "name": "vibe-code-security-scanner",
+  "version": "1.0.0",
+  "description": "Local MVP for scanning AI-built apps before launch.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "backend": "npm run dev --prefix backend",
+    "frontend": "npm run dev --prefix frontend"
+  },
+  "keywords": [],
+  "author": "Abhishek Mugale",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "concurrently": "^10.0.0"
+  }
+}

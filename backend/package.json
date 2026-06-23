@@ -1,0 +1,28 @@
+{
+  "name": "vibe-code-security-scanner-backend",
+  "version": "1.0.0",
+  "description": "Backend API for the Vibe-Code Security Scanner MVP.",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "Abhishek Mugale",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "adm-zip": "^0.5.17",
+    "cors": "^2.8.6",
+    "dotenv": "^16.4.7",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.5.2",
+    "fast-glob": "^3.3.3",
+    "helmet": "^8.2.0",
+    "ignore": "^7.0.5",
+    "mongodb": "^7.3.0",
+    "semver": "^7.8.1",
+    "zod": "^4.4.3"
+  }
+}
